@@ -123,8 +123,8 @@ PS2="{{ $fc.lt_grey }}FLYLINE_PROMPT_LINE_NUMBER:{{ $fc.reset }} "
 PS1_FILL="{{ $fc.green }}~{{ $fc.reset }}"
 
 # Keybinds
-flyline key bind Ctrl+p always=clearBuffer+prevHistoryEntry
-flyline key bind Ctrl+n always=clearBuffer+nextHistoryEntry
+flyline key bind Ctrl+p always=prevHistoryEntry
+flyline key bind Ctrl+n always=nextHistoryEntry
 flyline key bind Ctrl+b always=moveLeft
 flyline key bind Ctrl+f always=moveRight
 
