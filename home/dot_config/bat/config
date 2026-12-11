@@ -10,6 +10,9 @@
 --map-syntax "*.ino:C++"
 --map-syntax ".ignore:Git Ignore"
 
+# Pager and paging behavior
+--paging=always
+
 # Style
 #
 # default:         enables recommended style components (default).
